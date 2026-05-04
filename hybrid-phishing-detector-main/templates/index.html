@@ -1,0 +1,9 @@
+<!DOCTYPE html>
+<html><head><title>Phishing Detector</title></head><body>
+<h2>Hybrid Phishing URL Detector</h2>
+<form method="post">
+<input name="url" placeholder="Enter URL" style="width:300px;" required/>
+<button type="submit">Check</button>
+</form>
+{% if prediction %}<h3>Result: {{ prediction }}</h3>{% endif %}
+</body></html>
